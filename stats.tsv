@@ -1,0 +1,44 @@
+google-gemini/gemini-api-cli	506	81	Apache-2.0	Go	2026-11-16	0
+google-gemini/gemini-cli	108868	14959	Apache-2.0	TypeScript	2026-11-13	0
+simonw/llm	12767	1094	Apache-2.0	Python	2026-11-15	0
+simonw/llm-gemini	466	64	Apache-2.0	Python	2026-11-12	0
+googleapis/python-genai	4075	1067	Apache-2.0	Python	2026-11-16	0
+googleapis/dotnet-genai	161	49	Apache-2.0	HTML	2026-11-16	0
+googleapis/go-genai	1210	174	Apache-2.0	Go	2026-11-16	0
+googleapis/java-genai	401	126	Apache-2.0	Java	2026-11-16	0
+googleapis/js-genai	1715	297	Apache-2.0	TypeScript	2026-11-16	0
+langchain-ai/langchain-google	409	503	MIT	Python	2026-11-16	0
+googleapis/python-aiplatform	914	475	Apache-2.0	Python	2026-11-13	0
+google-gemini/deprecated-generative-ai-android	862	218	Apache-2.0	Kotlin	2025-05-14	1
+google-gemini/deprecated-generative-ai-dart	604	140	Apache-2.0	Dart	2025-04-17	1
+google-gemini/deprecated-generative-ai-js	1233	327	Apache-2.0	TypeScript	2025-08-08	1
+google-gemini/deprecated-generative-ai-python	2332	529	Apache-2.0	Python	2025-12-16	1
+google-gemini/deprecated-generative-ai-swift	1072	176	none	none	2026-05-15	1
+google/generative-ai-docs	2266	734	Apache-2.0	Jupyter Notebook	2026-01-26	0
+google-gemini/cookbook	17947	2834	Apache-2.0	Jupyter Notebook	2026-11-13	0
+google-gemini/gemini-api-quickstart	493	99	Apache-2.0	CSS	2025-04-14	0
+google-gemini/gemini-fullstack-langgraph-quickstart	18369	3056	Apache-2.0	Jupyter Notebook	2025-06-18	0
+GoogleCloudPlatform/generative-ai	17938	4524	Apache-2.0	Jupyter Notebook	2026-11-13	0
+google-gemini/live-api-web-console	2572	728	Apache-2.0	TypeScript	2025-10-14	0
+google-gemini/starter-applets	1357	450	Apache-2.0	TypeScript	2025-02-04	1
+google/adk-docs	1539	1498	Apache-2.0	Shell	2026-11-16	0
+google/adk-go	8967	1004	Apache-2.0	Go	2026-11-16	0
+google/adk-java	1772	447	Apache-2.0	Java	2026-11-16	0
+google/adk-js	1481	254	Apache-2.0	TypeScript	2026-11-14	0
+google/adk-kotlin	307	56	Apache-2.0	Kotlin	2026-11-16	0
+google/adk-python	22241	4371	Apache-2.0	Python	2026-11-16	0
+google/adk-recipes	10637	2962	Apache-2.0	Python	2026-11-13	0
+google/adk-web	1068	288	Apache-2.0	TypeScript	2026-11-09	0
+a2aproject/A2A	26560	2706	Apache-2.0	Shell	2026-11-16	0
+genkit-ai/genkit	6593	883	Apache-2.0	TypeScript	2026-11-13	0
+genkit-ai/genkit-python	13	3	Apache-2.0	Python	2026-11-13	0
+google/langextract	39323	2755	Apache-2.0	Python	2026-11-10	0
+pydantic/pydantic-ai	21239	3193	MIT	Python	2026-11-16	0
+mozilla-ai/document-to-podcast	189	37	Apache-2.0	Python	2025-08-26	0
+unionai-oss/notebook-llama	23	7	none	Python	2025-03-19	0
+lfnovo/open-notebook	42015	4825	MIT	TypeScript	2026-11-16	0
+gabrielchua/open-notebooklm	2591	275	Apache-2.0	Python	2024-12-07	0
+souzatharsis/podcastfy	6817	792	Apache-2.0	Python	2026-05-04	0
+PleasePrompto/notebooklm-mcp	3448	577	MIT	TypeScript	2026-09-10	1
+roomi-fields/notebooklm-mcp	242	65	MIT	TypeScript	2026-11-13	0
+teng-lin/notebooklm-py	20252	2691	MIT	Python	2026-11-07	0
